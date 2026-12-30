@@ -32,9 +32,10 @@ A one-page process note for business readers is in French:
 
 ## Results
 
-200 synthetic deliveries, one run, in a Linux sandbox with 4 CPUs and 8 GB of RAM.
+200 synthetic deliveries, first run, in a Linux sandbox with 4 CPUs and 8 GB of RAM.
 The [plan](evaluation/PLAN.md), the dataset and the scripts were committed before the
-run. The rules were not adjusted afterwards.
+run. The rules were not adjusted afterwards. A second run from a clean clone gave the
+same counts; only latency changed (p50 93 ms, p95 316 ms without faults).
 
 **The reliability part held:**
 
@@ -116,7 +117,7 @@ python evaluation/run.py && python evaluation/report.py
 python scripts/stack.py down
 ```
 
-Figures from a new run will differ slightly, mostly latency.
+A new run overwrites `results/`. Expect the same counts and different latency.
 
 ## Files
 
@@ -147,7 +148,9 @@ committed JSON. CI runs all of the tests, n8n included, against a PostgreSQL ser
 - If PostgreSQL itself is down, the error log is down too. This case was not tested.
 - A request with broken JSON is refused by n8n before the workflow starts, so it is
   not in `rejected_requests`.
-- One n8n process, one run, light load (4 senders in parallel). This is not a load test.
+- An unknown client goes to manual triage without an approval step, even if the text looks
+  sensitive.
+- One n8n process, light load (4 senders in parallel). This is not a load test.
 - n8n's telemetry, version checks and templates are turned off in `stack.py`. Network
   traffic was not audited.
 
