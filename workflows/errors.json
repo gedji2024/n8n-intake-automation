@@ -1,0 +1,57 @@
+{
+  "id": "intakeErrors0001",
+  "name": "Service request intake - errors",
+  "nodes": [
+    {
+      "id": "execution-failed",
+      "name": "Execution failed",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "record-failure",
+      "name": "Record failure",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.9,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT intake.record_workflow_failure($1, $2, $3) AS request_id",
+        "options": {
+          "queryReplacement": "={{ [$json.execution?.id ?? null, $json.execution?.lastNodeExecuted ?? null, $json.execution?.error?.message ?? 'Unknown error'] }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "id": "intakePostgres01",
+          "name": "Intake PostgreSQL"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Execution failed": {
+      "main": [
+        [
+          {
+            "node": "Record failure",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

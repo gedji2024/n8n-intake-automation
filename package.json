@@ -1,0 +1,15 @@
+{
+  "name": "n8n-intake-automation",
+  "private": true,
+  "license": "MIT",
+  "description": "Pins the self-hosted n8n version used by this project.",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "n8n": "2.50.21"
+  },
+  "scarfSettings": {
+    "enabled": false
+  }
+}
