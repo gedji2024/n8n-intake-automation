@@ -1,0 +1,92 @@
+id,request_id,execution_id,kind,node,attempt,http_status,message,occurred_at
+1,REQ-EVAL-0143,51,api_attempt_failed,Get client from API,1,503,Client API answered 503,2026-12-30 01:39:28.309630+00:00
+2,REQ-EVAL-0134,34,api_attempt_failed,Get client from API,1,,timeout of 1000ms exceeded,2026-12-30 01:39:28.362331+00:00
+3,REQ-EVAL-0143,51,api_attempt_failed,Get client from API,2,503,Client API answered 503,2026-12-30 01:39:28.826256+00:00
+4,REQ-EVAL-0128,45,api_attempt_failed,Get client from API,1,,timeout of 1000ms exceeded,2026-12-30 01:39:28.904839+00:00
+5,REQ-EVAL-0142,47,api_attempt_failed,Get client from API,1,,timeout of 1000ms exceeded,2026-12-30 01:39:28.945002+00:00
+6,REQ-EVAL-0143,51,api_attempt_failed,Get client from API,3,503,Client API answered 503,2026-12-30 01:39:29.842862+00:00
+7,REQ-EVAL-0134,34,api_attempt_failed,Get client from API,2,,timeout of 1000ms exceeded,2026-12-30 01:39:29.877966+00:00
+8,REQ-EVAL-0128,45,api_attempt_failed,Get client from API,2,,timeout of 1000ms exceeded,2026-12-30 01:39:30.422006+00:00
+9,REQ-EVAL-0142,47,api_attempt_failed,Get client from API,2,,timeout of 1000ms exceeded,2026-12-30 01:39:30.461105+00:00
+10,REQ-EVAL-0131,52,api_attempt_failed,Get client from API,1,503,Client API answered 503,2026-12-30 01:39:30.973794+00:00
+11,REQ-EVAL-0131,52,api_attempt_failed,Get client from API,2,503,Client API answered 503,2026-12-30 01:39:31.492262+00:00
+12,REQ-EVAL-0143,51,api_attempt_failed,Get client from API,4,503,Client API answered 503,2026-12-30 01:39:31.870101+00:00
+13,REQ-EVAL-0143,51,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:39:31.967596+00:00
+14,REQ-EVAL-0142,47,api_attempt_failed,Get client from API,3,,timeout of 1000ms exceeded,2026-12-30 01:39:32.486112+00:00
+15,REQ-EVAL-0138,79,api_attempt_failed,Get client from API,1,,timeout of 1000ms exceeded,2026-12-30 01:39:34.209937+00:00
+16,REQ-EVAL-0144,96,api_attempt_failed,Get client from API,1,,timeout of 1000ms exceeded,2026-12-30 01:39:35.288945+00:00
+17,REQ-EVAL-0142,47,api_attempt_failed,Get client from API,4,,timeout of 1000ms exceeded,2026-12-30 01:39:35.509035+00:00
+18,REQ-EVAL-0142,47,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:39:35.560530+00:00
+19,REQ-EVAL-0130,102,api_attempt_failed,Get client from API,1,,timeout of 1000ms exceeded,2026-12-30 01:39:35.668461+00:00
+20,REQ-EVAL-0138,79,api_attempt_failed,Get client from API,2,,timeout of 1000ms exceeded,2026-12-30 01:39:35.734153+00:00
+21,REQ-EVAL-0144,96,api_attempt_failed,Get client from API,2,,timeout of 1000ms exceeded,2026-12-30 01:39:36.824924+00:00
+22,REQ-EVAL-0132,109,api_attempt_failed,Get client from API,1,,timeout of 1000ms exceeded,2026-12-30 01:39:37.004006+00:00
+23,REQ-EVAL-0138,79,api_attempt_failed,Get client from API,3,,timeout of 1000ms exceeded,2026-12-30 01:39:37.761024+00:00
+24,REQ-EVAL-0132,109,api_attempt_failed,Get client from API,2,,timeout of 1000ms exceeded,2026-12-30 01:39:38.519213+00:00
+25,REQ-EVAL-0144,96,api_attempt_failed,Get client from API,3,,timeout of 1000ms exceeded,2026-12-30 01:39:38.841828+00:00
+26,REQ-EVAL-0136,135,api_attempt_failed,Get client from API,1,,timeout of 1000ms exceeded,2026-12-30 01:39:39.172583+00:00
+27,REQ-EVAL-0141,136,api_attempt_failed,Get client from API,1,503,Client API answered 503,2026-12-30 01:39:39.773028+00:00
+28,REQ-EVAL-0141,136,api_attempt_failed,Get client from API,2,503,Client API answered 503,2026-12-30 01:39:40.289540+00:00
+29,REQ-EVAL-0132,109,api_attempt_failed,Get client from API,3,,timeout of 1000ms exceeded,2026-12-30 01:39:40.555812+00:00
+30,REQ-EVAL-0127,146,api_attempt_failed,Get client from API,1,503,Client API answered 503,2026-12-30 01:39:40.621443+00:00
+31,REQ-EVAL-0141,136,api_attempt_failed,Get client from API,3,503,Client API answered 503,2026-12-30 01:39:41.318582+00:00
+32,REQ-EVAL-0144,96,api_attempt_failed,Get client from API,4,,timeout of 1000ms exceeded,2026-12-30 01:39:41.862636+00:00
+33,REQ-EVAL-0144,96,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:39:41.949386+00:00
+34,REQ-EVAL-0129,169,api_attempt_failed,Get client from API,1,503,Client API answered 503,2026-12-30 01:39:42.698240+00:00
+35,REQ-EVAL-0133,171,api_attempt_failed,Get client from API,1,503,Client API answered 503,2026-12-30 01:39:42.850088+00:00
+36,REQ-EVAL-0140,161,api_attempt_failed,Get client from API,1,,timeout of 1000ms exceeded,2026-12-30 01:39:43.151961+00:00
+37,REQ-EVAL-0129,169,api_attempt_failed,Get client from API,2,503,Client API answered 503,2026-12-30 01:39:43.212849+00:00
+38,REQ-EVAL-0141,136,api_attempt_failed,Get client from API,4,503,Client API answered 503,2026-12-30 01:39:43.338385+00:00
+39,REQ-EVAL-0141,136,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:39:43.412069+00:00
+40,REQ-EVAL-0139,183,api_attempt_failed,Get client from API,1,503,Client API answered 503,2026-12-30 01:39:44.144567+00:00
+41,REQ-EVAL-0129,169,api_attempt_failed,Get client from API,3,503,Client API answered 503,2026-12-30 01:39:44.239459+00:00
+42,REQ-EVAL-0135,187,api_attempt_failed,Get client from API,1,503,Client API answered 503,2026-12-30 01:39:44.419431+00:00
+43,REQ-EVAL-0140,161,api_attempt_failed,Get client from API,2,,timeout of 1000ms exceeded,2026-12-30 01:39:44.676358+00:00
+44,REQ-EVAL-0139,183,api_attempt_failed,Get client from API,2,503,Client API answered 503,2026-12-30 01:39:44.676448+00:00
+45,REQ-EVAL-0135,187,api_attempt_failed,Get client from API,2,503,Client API answered 503,2026-12-30 01:39:44.933149+00:00
+46,REQ-EVAL-0139,183,api_attempt_failed,Get client from API,3,503,Client API answered 503,2026-12-30 01:39:45.690654+00:00
+47,REQ-EVAL-0135,187,api_attempt_failed,Get client from API,3,503,Client API answered 503,2026-12-30 01:39:45.947095+00:00
+48,REQ-EVAL-0140,161,api_attempt_failed,Get client from API,3,,timeout of 1000ms exceeded,2026-12-30 01:39:46.697962+00:00
+49,REQ-EVAL-0137,196,api_attempt_failed,Get client from API,1,503,Client API answered 503,2026-12-30 01:39:46.977415+00:00
+50,REQ-EVAL-0137,196,api_attempt_failed,Get client from API,2,503,Client API answered 503,2026-12-30 01:39:47.493297+00:00
+51,REQ-EVAL-0139,183,api_attempt_failed,Get client from API,4,503,Client API answered 503,2026-12-30 01:39:47.711524+00:00
+52,REQ-EVAL-0139,183,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:39:47.768118+00:00
+53,REQ-EVAL-0140,161,api_attempt_failed,Get client from API,4,,timeout of 1000ms exceeded,2026-12-30 01:39:49.714924+00:00
+54,REQ-EVAL-0140,161,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:39:49.768857+00:00
+55,REQ-EVAL-0174,222,api_attempt_failed,Get client from API,1,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:51.000097+00:00
+56,REQ-EVAL-0174,222,api_attempt_failed,Get client from API,2,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:51.512880+00:00
+57,REQ-EVAL-0174,222,api_attempt_failed,Get client from API,3,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:52.527254+00:00
+58,REQ-EVAL-0174,222,api_attempt_failed,Get client from API,4,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:54.555803+00:00
+59,REQ-EVAL-0174,222,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:39:54.741790+00:00
+60,REQ-EVAL-0175,223,api_attempt_failed,Get client from API,1,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:54.768668+00:00
+61,REQ-EVAL-0175,223,api_attempt_failed,Get client from API,2,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:55.284421+00:00
+62,REQ-EVAL-0175,223,api_attempt_failed,Get client from API,3,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:56.299361+00:00
+63,REQ-EVAL-0175,223,api_attempt_failed,Get client from API,4,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:58.313878+00:00
+64,REQ-EVAL-0175,223,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:39:58.371807+00:00
+65,REQ-EVAL-0176,225,api_attempt_failed,Get client from API,1,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:58.397668+00:00
+66,REQ-EVAL-0176,225,api_attempt_failed,Get client from API,2,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:58.912654+00:00
+67,REQ-EVAL-0176,225,api_attempt_failed,Get client from API,3,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:39:59.927122+00:00
+68,REQ-EVAL-0176,225,api_attempt_failed,Get client from API,4,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:01.940605+00:00
+69,REQ-EVAL-0176,225,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:40:01.995531+00:00
+70,REQ-EVAL-0177,227,api_attempt_failed,Get client from API,1,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:02.019486+00:00
+71,REQ-EVAL-0177,227,api_attempt_failed,Get client from API,2,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:02.540438+00:00
+72,REQ-EVAL-0177,227,api_attempt_failed,Get client from API,3,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:03.554808+00:00
+73,REQ-EVAL-0177,227,api_attempt_failed,Get client from API,4,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:05.568309+00:00
+74,REQ-EVAL-0177,227,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:40:05.651888+00:00
+75,REQ-EVAL-0178,229,api_attempt_failed,Get client from API,1,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:05.676429+00:00
+76,REQ-EVAL-0178,229,api_attempt_failed,Get client from API,2,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:06.193902+00:00
+77,REQ-EVAL-0178,229,api_attempt_failed,Get client from API,3,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:07.208157+00:00
+78,REQ-EVAL-0178,229,api_attempt_failed,Get client from API,4,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:09.220378+00:00
+79,REQ-EVAL-0178,229,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:40:09.275651+00:00
+80,REQ-EVAL-0179,231,api_attempt_failed,Get client from API,1,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:09.301615+00:00
+81,REQ-EVAL-0179,231,api_attempt_failed,Get client from API,2,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:09.816763+00:00
+82,REQ-EVAL-0179,231,api_attempt_failed,Get client from API,3,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:10.857295+00:00
+83,REQ-EVAL-0179,231,api_attempt_failed,Get client from API,4,,connect ECONNREFUSED 127.0.0.1:8001,2026-12-30 01:40:12.872807+00:00
+84,REQ-EVAL-0179,231,workflow_failed,Stop with error,,,Client API unavailable after 4 attempts,2026-12-30 01:40:12.901868+00:00
+85,REQ-EVAL-0180,234,workflow_failed,Get policy from MCP,,,Could not connect to your MCP server,2026-12-30 01:40:14.790105+00:00
+86,REQ-EVAL-0181,236,workflow_failed,Get policy from MCP,,,Could not connect to your MCP server,2026-12-30 01:40:15.884422+00:00
+87,REQ-EVAL-0182,238,workflow_failed,Get policy from MCP,,,Could not connect to your MCP server,2026-12-30 01:40:16.974271+00:00
+88,REQ-EVAL-0183,240,workflow_failed,Get policy from MCP,,,Could not connect to your MCP server,2026-12-30 01:40:18.049861+00:00
+89,REQ-EVAL-0097,87,approval_denied,Wait for approver,,,APP-HR is not allowed to decide; role privacy_officer is required,2026-12-30 01:40:20.559570+00:00
+90,REQ-EVAL-0098,180,approval_denied,Wait for approver,,,APP-HR is not allowed to decide; role privacy_officer is required,2026-12-30 01:40:21.913634+00:00
+91,REQ-EVAL-0100,54,approval_denied,Wait for approver,,,APP-HR is not allowed to decide; role privacy_officer is required,2026-12-30 01:40:22.992908+00:00

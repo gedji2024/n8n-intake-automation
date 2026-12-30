@@ -1,0 +1,27 @@
+request_id,status,reasons,approver_role,sla_hours,requested_at,expires_at,decided_at,decided_by,comment
+REQ-EVAL-0097,approved,"[""A1 sensitive category""]",privacy_officer,72,2026-12-30 01:39:33.666813+00:00,2027-01-02 01:39:33.666813+00:00,2026-12-30 01:40:21.872242+00:00,APP-PRIVACY,scripted evaluation decision
+REQ-EVAL-0098,approved,"[""A1 sensitive category""]",privacy_officer,24,2026-12-30 01:39:43.914974+00:00,2027-01-02 01:39:43.914974+00:00,2026-12-30 01:40:22.954187+00:00,APP-PRIVACY,scripted evaluation decision
+REQ-EVAL-0100,approved,"[""A1 sensitive category""]",privacy_officer,24,2026-12-30 01:39:31.635968+00:00,2027-01-02 01:39:31.635968+00:00,2026-12-30 01:40:24.034946+00:00,APP-PRIVACY,scripted evaluation decision
+REQ-EVAL-0101,rejected,"[""A1 sensitive category""]",privacy_officer,72,2026-12-30 01:39:43.761165+00:00,2027-01-02 01:39:43.761165+00:00,2026-12-30 01:40:24.080499+00:00,APP-PRIVACY,scripted evaluation decision
+REQ-EVAL-0102,approved,"[""A1 sensitive category""]",privacy_officer,72,2026-12-30 01:39:36.571191+00:00,2027-01-02 01:39:36.571191+00:00,2026-12-30 01:40:24.116498+00:00,APP-PRIVACY,scripted evaluation decision
+REQ-EVAL-0103,approved,"[""A1 sensitive category""]",privacy_officer,72,2026-12-30 01:39:26.859012+00:00,2027-01-02 01:39:26.859012+00:00,2026-12-30 01:40:24.152598+00:00,APP-PRIVACY,scripted evaluation decision
+REQ-EVAL-0104,approved,"[""A1 sensitive category""]",privacy_officer,72,2026-12-30 01:39:32.038731+00:00,2027-01-02 01:39:32.038731+00:00,2026-12-30 01:40:24.189569+00:00,APP-PRIVACY,scripted evaluation decision
+REQ-EVAL-0106,rejected,"[""A1 sensitive category""]",hr_manager,72,2026-12-30 01:39:32.678284+00:00,2027-01-02 01:39:32.678284+00:00,2026-12-30 01:40:24.222116+00:00,APP-HR,scripted evaluation decision
+REQ-EVAL-0107,approved,"[""A1 sensitive category""]",hr_manager,72,2026-12-30 01:39:31.555281+00:00,2027-01-02 01:39:31.555281+00:00,2026-12-30 01:40:24.255235+00:00,APP-HR,scripted evaluation decision
+REQ-EVAL-0108,approved,"[""A1 sensitive category""]",hr_manager,24,2026-12-30 01:39:34.531077+00:00,2027-01-02 01:39:34.531077+00:00,2026-12-30 01:40:24.291690+00:00,APP-HR,scripted evaluation decision
+REQ-EVAL-0109,approved,"[""A1 sensitive category""]",hr_manager,24,2026-12-30 01:39:47.816471+00:00,2027-01-02 01:39:47.816471+00:00,2026-12-30 01:40:24.321804+00:00,APP-HR,scripted evaluation decision
+REQ-EVAL-0110,rejected,"[""A1 sensitive category""]",hr_manager,24,2026-12-30 01:39:40.308126+00:00,2027-01-02 01:39:40.308126+00:00,2026-12-30 01:40:24.352225+00:00,APP-HR,scripted evaluation decision
+REQ-EVAL-0111,approved,"[""A1 sensitive category""]",hr_manager,72,2026-12-30 01:39:37.573271+00:00,2027-01-02 01:39:37.573271+00:00,2026-12-30 01:40:24.383414+00:00,APP-HR,scripted evaluation decision
+REQ-EVAL-0112,approved,"[""A1 sensitive category""]",hr_manager,72,2026-12-30 01:39:26.838996+00:00,2027-01-02 01:39:26.838996+00:00,2026-12-30 01:40:24.414988+00:00,APP-HR,scripted evaluation decision
+REQ-EVAL-0113,approved,"[""A4 privileged access""]",security_manager,24,2026-12-30 01:39:43.711370+00:00,2027-01-02 01:39:43.711370+00:00,2026-12-30 01:40:24.523469+00:00,APP-SEC,scripted evaluation decision
+REQ-EVAL-0114,rejected,"[""A4 privileged access""]",security_manager,72,2026-12-30 01:39:42.421830+00:00,2027-01-02 01:39:42.421830+00:00,2026-12-30 01:40:24.557784+00:00,APP-SEC,scripted evaluation decision
+REQ-EVAL-0116,approved,"[""A4 privileged access""]",security_manager,72,2026-12-30 01:39:33.933203+00:00,2027-01-02 01:39:33.933203+00:00,2026-12-30 01:40:24.592440+00:00,APP-SEC,scripted evaluation decision
+REQ-EVAL-0117,approved,"[""A2 amount above 1000""]",finance_manager,24,2026-12-30 01:39:33.535402+00:00,2027-01-02 01:39:33.535402+00:00,2026-12-30 01:40:24.631796+00:00,APP-FINANCE,scripted evaluation decision
+REQ-EVAL-0118,approved,"[""A2 amount above 1000""]",finance_manager,72,2026-12-30 01:39:41.498979+00:00,2027-01-02 01:39:41.498979+00:00,2026-12-30 01:40:24.667113+00:00,APP-FINANCE,scripted evaluation decision
+REQ-EVAL-0119,rejected,"[""A2 amount above 1000""]",finance_manager,72,2026-12-30 01:39:42.717155+00:00,2027-01-02 01:39:42.717155+00:00,2026-12-30 01:40:24.705290+00:00,APP-FINANCE,scripted evaluation decision
+REQ-EVAL-0120,approved,"[""A2 amount above 1000""]",finance_manager,72,2026-12-30 01:39:42.589335+00:00,2027-01-02 01:39:42.589335+00:00,2026-12-30 01:40:24.737270+00:00,APP-FINANCE,scripted evaluation decision
+REQ-EVAL-0121,approved,"[""A2 amount above 1000""]",finance_manager,72,2026-12-30 01:39:36.393521+00:00,2027-01-02 01:39:36.393521+00:00,2026-12-30 01:40:24.769427+00:00,APP-FINANCE,scripted evaluation decision
+REQ-EVAL-0122,approved,"[""A3 amount missing""]",finance_manager,72,2026-12-30 01:39:32.799859+00:00,2027-01-02 01:39:32.799859+00:00,2026-12-30 01:40:24.822290+00:00,APP-FINANCE,scripted evaluation decision
+REQ-EVAL-0124,rejected,"[""A5 client suspended""]",account_manager,72,2026-12-30 01:39:42.797254+00:00,2027-01-02 01:39:42.797254+00:00,2026-12-30 01:40:24.870775+00:00,APP-ACCOUNT,scripted evaluation decision
+REQ-EVAL-0125,approved,"[""A5 client suspended""]",account_manager,72,2026-12-30 01:39:43.645066+00:00,2027-01-02 01:39:43.645066+00:00,2026-12-30 01:40:24.940022+00:00,APP-ACCOUNT,scripted evaluation decision
+REQ-EVAL-0126,approved,"[""A5 client suspended""]",account_manager,72,2026-12-30 01:39:36.884151+00:00,2027-01-02 01:39:36.884151+00:00,2026-12-30 01:40:24.976806+00:00,APP-ACCOUNT,scripted evaluation decision

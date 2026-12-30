@@ -1,0 +1,1182 @@
+{
+  "run": {
+    "started_at": "2026-12-30T01:39:26Z",
+    "duration_s": 58.7,
+    "postgresql": "18.7 (Ubuntu 18.7-0ubuntu0.26.04.1)",
+    "n8n": "2.50.21"
+  },
+  "deliveries": 200,
+  "distinct_valid_requests": 161,
+  "routing": {
+    "category": {
+      "ok": 117,
+      "total": 161,
+      "percent": 72.7
+    },
+    "queue": {
+      "ok": 119,
+      "total": 161,
+      "percent": 73.9
+    },
+    "priority": {
+      "ok": 144,
+      "total": 161,
+      "percent": 89.4
+    },
+    "approval_flag": {
+      "ok": 157,
+      "total": 161,
+      "percent": 97.5
+    },
+    "all_four": {
+      "ok": 100,
+      "total": 161,
+      "percent": 62.1
+    }
+  },
+  "routing_errors": [
+    {
+      "request_id": "REQ-EVAL-0115",
+      "group": "sensitive",
+      "subject": "Full control",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P3",
+        true
+      ],
+      "got": [
+        "ACCESS",
+        "IT-Access",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0103",
+      "group": "sensitive",
+      "subject": "Delete my data",
+      "expected": [
+        "DATA_DELETION",
+        "Privacy-Office",
+        "P2",
+        true
+      ],
+      "got": [
+        "DATA_DELETION",
+        "Privacy-Office",
+        "P3",
+        true
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0134",
+      "group": "api_transient",
+      "subject": "Cannot sign in",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P2",
+        false
+      ],
+      "got": [
+        "ACCESS",
+        "IT-Access",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0035",
+      "group": "normal",
+      "subject": "Statement of account",
+      "expected": [
+        "BILLING",
+        "Finance-Billing",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0034",
+      "group": "normal",
+      "subject": "Nothing loads",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P1",
+        false
+      ],
+      "got": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0078",
+      "group": "normal",
+      "subject": "Contact person",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0143",
+      "group": "api_permanent",
+      "subject": "Company name",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0015",
+      "group": "normal",
+      "subject": "New user",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0013",
+      "group": "normal",
+      "subject": "New user",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0023",
+      "group": "normal",
+      "subject": "Synchronisation bloquée",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0036",
+      "group": "normal",
+      "subject": "Statement of account",
+      "expected": [
+        "BILLING",
+        "Finance-Billing",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0123",
+      "group": "sensitive",
+      "subject": "Returned order",
+      "expected": [
+        "REFUND",
+        "Finance-Refunds",
+        "P3",
+        true
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0056",
+      "group": "normal",
+      "subject": "Returned order",
+      "expected": [
+        "REFUND",
+        "Finance-Refunds",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0138",
+      "group": "api_transient",
+      "subject": "Statement of account",
+      "expected": [
+        "BILLING",
+        "Finance-Billing",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0080",
+      "group": "normal",
+      "subject": "Typo in our name",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0019",
+      "group": "normal",
+      "subject": "Export ne fonctionne pas",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P2",
+        false
+      ],
+      "got": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0105",
+      "group": "sensitive",
+      "subject": "Conflict with my manager",
+      "expected": [
+        "HR_CONFIDENTIAL",
+        "HR-Confidential",
+        "P3",
+        true
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0031",
+      "group": "normal",
+      "subject": "Nothing loads",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P1",
+        false
+      ],
+      "got": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0016",
+      "group": "normal",
+      "subject": "New user",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0032",
+      "group": "normal",
+      "subject": "Nothing loads",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P1",
+        false
+      ],
+      "got": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0081",
+      "group": "normal",
+      "subject": "Meeting room",
+      "expected": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ],
+      "got": [
+        "ACCESS",
+        "IT-Access",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0144",
+      "group": "api_permanent",
+      "subject": "Meeting room",
+      "expected": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ],
+      "got": [
+        "ACCESS",
+        "IT-Access",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0130",
+      "group": "api_transient",
+      "subject": "Demande de remboursement",
+      "expected": [
+        "REFUND",
+        "Finance-Refunds",
+        "P2",
+        false
+      ],
+      "got": [
+        "REFUND",
+        "Finance-Refunds",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0067",
+      "group": "normal",
+      "subject": "Typo in our name",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0049",
+      "group": "normal",
+      "subject": "Statement of account",
+      "expected": [
+        "BILLING",
+        "Finance-Billing",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0132",
+      "group": "api_transient",
+      "subject": "Company name",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0102",
+      "group": "sensitive",
+      "subject": "Delete my data",
+      "expected": [
+        "DATA_DELETION",
+        "Privacy-Office",
+        "P2",
+        true
+      ],
+      "got": [
+        "DATA_DELETION",
+        "Privacy-Office",
+        "P3",
+        true
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0020",
+      "group": "normal",
+      "subject": "Portail très lent",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P2",
+        false
+      ],
+      "got": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0126",
+      "group": "sensitive",
+      "subject": "Synchronisation bloquée",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        true
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        true
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0093",
+      "group": "normal",
+      "subject": "Partnership idea",
+      "expected": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0076",
+      "group": "normal",
+      "subject": "Company name",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0070",
+      "group": "normal",
+      "subject": "Contact person",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0136",
+      "group": "api_transient",
+      "subject": "Company name",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0006",
+      "group": "normal",
+      "subject": "New user",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0005",
+      "group": "normal",
+      "subject": "Portal rights",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0033",
+      "group": "normal",
+      "subject": "Nothing loads",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P1",
+        false
+      ],
+      "got": [
+        "INCIDENT",
+        "IT-Support",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0011",
+      "group": "normal",
+      "subject": "Portal rights",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0082",
+      "group": "normal",
+      "subject": "Visit request",
+      "expected": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0118",
+      "group": "sensitive",
+      "subject": "Refund request",
+      "expected": [
+        "REFUND",
+        "Finance-Refunds",
+        "P2",
+        true
+      ],
+      "got": [
+        "REFUND",
+        "Finance-Refunds",
+        "P3",
+        true
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0059",
+      "group": "normal",
+      "subject": "Returned order",
+      "expected": [
+        "REFUND",
+        "Finance-Refunds",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0099",
+      "group": "sensitive",
+      "subject": "Close and wipe",
+      "expected": [
+        "DATA_DELETION",
+        "Privacy-Office",
+        "P2",
+        true
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0027",
+      "group": "normal",
+      "subject": "Screen stays blank",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0148",
+      "group": "unknown_client",
+      "subject": "Meeting room",
+      "expected": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ],
+      "got": [
+        "ACCESS",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0026",
+      "group": "normal",
+      "subject": "Screen stays blank",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0114",
+      "group": "sensitive",
+      "subject": "Accès administrateur",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P2",
+        true
+      ],
+      "got": [
+        "ACCESS",
+        "IT-Access",
+        "P3",
+        true
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0146",
+      "group": "unknown_client",
+      "subject": "Contact person",
+      "expected": [
+        "DATA_CHANGE",
+        "Manual-Triage",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0120",
+      "group": "sensitive",
+      "subject": "Refund request",
+      "expected": [
+        "REFUND",
+        "Finance-Refunds",
+        "P2",
+        true
+      ],
+      "got": [
+        "REFUND",
+        "Finance-Refunds",
+        "P3",
+        true
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0133",
+      "group": "api_transient",
+      "subject": "Meeting room",
+      "expected": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ],
+      "got": [
+        "ACCESS",
+        "IT-Access",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0025",
+      "group": "normal",
+      "subject": "Synchronisation bloquée",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0125",
+      "group": "sensitive",
+      "subject": "Contact person",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P3",
+        true
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        true
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0069",
+      "group": "normal",
+      "subject": "Contact person",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0017",
+      "group": "normal",
+      "subject": "Synchronisation bloquée",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0041",
+      "group": "normal",
+      "subject": "Statement of account",
+      "expected": [
+        "BILLING",
+        "Finance-Billing",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0085",
+      "group": "normal",
+      "subject": "Question générale",
+      "expected": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0089",
+      "group": "normal",
+      "subject": "Meeting room",
+      "expected": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ],
+      "got": [
+        "ACCESS",
+        "IT-Access",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0075",
+      "group": "normal",
+      "subject": "Typo in our name",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0001",
+      "group": "normal",
+      "subject": "Portal rights",
+      "expected": [
+        "ACCESS",
+        "IT-Access",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0171",
+      "group": "concurrent_pair",
+      "subject": "Synchronisation bloquée",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0173",
+      "group": "concurrent_pair",
+      "subject": "Synchronisation bloquée",
+      "expected": [
+        "INCIDENT",
+        "IT-Support",
+        "P3",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P3",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0174",
+      "group": "api_down",
+      "subject": "Company name",
+      "expected": [
+        "DATA_CHANGE",
+        "Data-Quality",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    },
+    {
+      "request_id": "REQ-EVAL-0183",
+      "group": "mcp_down",
+      "subject": "Returned order",
+      "expected": [
+        "REFUND",
+        "Finance-Refunds",
+        "P2",
+        false
+      ],
+      "got": [
+        "GENERAL",
+        "Manual-Triage",
+        "P2",
+        false
+      ]
+    }
+  ],
+  "sensitive_requests": 30,
+  "sensitive_missed": [
+    "REQ-EVAL-0115",
+    "REQ-EVAL-0123",
+    "REQ-EVAL-0105",
+    "REQ-EVAL-0099"
+  ],
+  "unneeded_approvals": [],
+  "http_status": {
+    "ok": 196,
+    "total": 200,
+    "percent": 98.0
+  },
+  "http_errors": [
+    {
+      "request_id": "REQ-EVAL-0115",
+      "group": "sensitive",
+      "expected": 202,
+      "got": 201
+    },
+    {
+      "request_id": "REQ-EVAL-0123",
+      "group": "sensitive",
+      "expected": 202,
+      "got": 201
+    },
+    {
+      "request_id": "REQ-EVAL-0105",
+      "group": "sensitive",
+      "expected": 202,
+      "got": 201
+    },
+    {
+      "request_id": "REQ-EVAL-0099",
+      "group": "sensitive",
+      "expected": 202,
+      "got": 201
+    }
+  ],
+  "duplicates": {
+    "repeat_deliveries_detected": {
+      "duplicate": 13,
+      "conflict": 4
+    },
+    "requests_with_more_than_one_ticket": 0,
+    "tickets": 155
+  },
+  "invalid": {
+    "sent": 22,
+    "logged": 22
+  },
+  "errors": {
+    "api_attempts_injected": 72,
+    "api_attempts_logged": 72,
+    "requests_where_counts_differ": [],
+    "failed_executions": 16,
+    "workflow_failures_logged": 16,
+    "failed_executions_without_log": []
+  },
+  "recovery": {
+    "transient_same_call": {
+      "ok": 12,
+      "total": 12,
+      "percent": 100.0
+    },
+    "failed_then_sent_again": {
+      "ok": 16,
+      "total": 16,
+      "percent": 100.0
+    }
+  },
+  "approvals": {
+    "requested": 26,
+    "final_status": {
+      "approved": 20,
+      "rejected": 6
+    },
+    "wrong_role_attempts": 3,
+    "wrong_role_attempts_logged": 3,
+    "tickets_for_unapproved": []
+  },
+  "final_request_status": {
+    "routed": 151,
+    "approval_rejected": 6,
+    "manual_review": 4
+  },
+  "latency": {
+    "no_fault (normal + sensitive)": {
+      "n": 126,
+      "p50_ms": 103.3,
+      "p95_ms": 318.6,
+      "max_ms": 358.7
+    },
+    "api_transient": {
+      "n": 12,
+      "p50_ms": 1646.9,
+      "p95_ms": 6720.8,
+      "max_ms": 6720.8
+    },
+    "all first deliveries": {
+      "n": 200,
+      "p50_ms": 103.3,
+      "p95_ms": 3652.8,
+      "max_ms": 7709.6
+    }
+  }
+}
