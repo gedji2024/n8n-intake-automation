@@ -53,6 +53,10 @@ def summarise():
                 "expected": [want["category"], want["queue"], want["priority"], want["requires_approval"]],
                 "got": [got.get("category"), got.get("queue"), got.get("priority"),
                         got.get("requires_approval") == "True"]})
+    # Added after the run, from the same raw data: where did wrongly routed requests go?
+    wrong_queue = [w for w in wrong if w["expected"][1] != w["got"][1]]
+    to_triage = sum(w["got"][1] == "Manual-Triage" for w in wrong_queue)
+
     # 2. Missed approvals
     sensitive = [i for i, r in truth.items() if r["expected"]["requires_approval"]]
     missed = [i for i in sensitive if i not in approvals]
@@ -98,6 +102,8 @@ def summarise():
         "deliveries": len(first), "distinct_valid_requests": len(truth),
         "routing": {k: ratio(correct[k], len(truth))
                     for k in ("category", "queue", "priority", "approval_flag", "all_four")},
+        "wrong_queue": {"total": len(wrong_queue), "sent_to_manual_triage": to_triage,
+                        "sent_to_wrong_team": len(wrong_queue) - to_triage},
         "routing_errors": wrong,
         "sensitive_requests": len(sensitive), "sensitive_missed": missed,
         "unneeded_approvals": sorted(set(approvals) - set(sensitive)),
@@ -143,6 +149,8 @@ def markdown(s):
         f"| Deliveries sent | {s['deliveries']} |",
         f"| Expected HTTP answer | {r(s['http_status'])} |",
         *(f"| Correct {k.replace('_', ' ')} | {r(v)} |" for k, v in s["routing"].items()),
+        f"| Wrong queue: left in manual triage / sent to another team | "
+        f"{s['wrong_queue']['sent_to_manual_triage']} / {s['wrong_queue']['sent_to_wrong_team']} |",
         f"| Sensitive requests that skipped approval | {len(s['sensitive_missed'])} of {s['sensitive_requests']} |",
         f"| Normal requests sent to approval by mistake | {len(s['unneeded_approvals'])} |",
         f"| Requests with more than one ticket | {d['requests_with_more_than_one_ticket']} |",

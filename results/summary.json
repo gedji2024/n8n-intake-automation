@@ -34,6 +34,11 @@
       "percent": 62.1
     }
   },
+  "wrong_queue": {
+    "total": 42,
+    "sent_to_manual_triage": 38,
+    "sent_to_wrong_team": 4
+  },
   "routing_errors": [
     {
       "request_id": "REQ-EVAL-0115",

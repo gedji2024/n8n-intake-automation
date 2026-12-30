@@ -13,6 +13,7 @@ Run started 2026-12-30T01:39:26Z, n8n 2.50.21, PostgreSQL 18.7 (Ubuntu 18.7-0ubu
 | Correct priority | 144/161 (89.4%) |
 | Correct approval flag | 157/161 (97.5%) |
 | Correct all four | 100/161 (62.1%) |
+| Wrong queue: left in manual triage / sent to another team | 38 / 4 |
 | Sensitive requests that skipped approval | 4 of 30 |
 | Normal requests sent to approval by mistake | 0 |
 | Requests with more than one ticket | 0 |

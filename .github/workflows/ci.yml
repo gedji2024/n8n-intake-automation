@@ -1,0 +1,48 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: intake
+          POSTGRES_PASSWORD: ci-only-password
+          POSTGRES_DB: intake
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U intake" --health-interval 5s
+          --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://intake:ci-only-password@127.0.0.1:5432/intake
+      SCARF_ANALYTICS: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: "24", cache: npm }
+      - run: pip install -r requirements.txt
+      - run: python scripts/stack.py init --env-only
+      - name: Tests without n8n (rules, SQL, services, files)
+        run: pytest -m "not e2e"
+      - name: Install n8n
+        run: npm ci --no-audit --no-fund
+      - name: Import the workflows and start the stack
+        run: |
+          python scripts/stack.py init
+          python scripts/stack.py up
+      - name: End-to-end tests through the real n8n workflow
+        run: pytest -m e2e
+      - name: Logs on failure
+        if: failure()
+        run: tail -n 100 .runtime/*.log
+      - if: always()
+        run: python scripts/stack.py down
